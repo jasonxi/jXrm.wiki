@@ -2,5 +2,5 @@
 | Method | Comment |
 | --- | --- |
 | [[.val()]] | Get or set values |
-| [[.hide()]] | Hide fields |
+| [[.hide()]] | Hide the matched fields |
 | [[.show()]] | Display the matched fields |
