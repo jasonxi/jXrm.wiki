@@ -3,4 +3,4 @@
 | --- | --- |
 | [[.val()]] | Get or set values |
 | [[.hide()]] | Hide fields |
-| [[.show()]] | Show fields |
+| [[.show()]] | Display the matched fields |
