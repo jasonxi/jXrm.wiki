@@ -1,6 +1,6 @@
 
 | Method | Comment |
 | --- | --- |
-| [[.val()]] | |
-| [[.hide()]] | |
-| [[.show()]] | |
+| [[.val()]] | Get or set values |
+| [[.hide()]] | Hide fields |
+| [[.show()]] | Show fields |
