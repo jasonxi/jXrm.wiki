@@ -1,3 +1,0 @@
-
-***
-ONKIC PTY LTD
