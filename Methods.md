@@ -1,16 +1,20 @@
 ## jXrm methods
 | Method | Description |
 | --- | --- |
+| [[.addOnLoad()]] | Add on load handler |
 | [[.alert()]] | Show alert message |
 | [[.confirm()]] | Show confirm message |
 | [[.disableForm()]] | Disable fields on a form |
 | [[.enableForm()]] | Enable fields on a form |
+| [[.getFormContext()]] | Get form context |
 | [[.hideSection()]] | Hide a section |
 | [[.hideTab()]] | Hide a tab |
 | [[.openFile()]] | Open a file |
 | [[.openForm()]] | Open an entity form |
 | [[.openUrl()]] | Open an Url |
 | [[.openWebResource()]] | Open a Web Resource |
+| [[.refresh()]] | Refresh the current data |
+| [[.save()]] | Save the current data |
 | [[.showSection()]] | Show a section |
 | [[.showTab()]] | Show a tab |
 
