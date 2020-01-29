@@ -1,7 +1,19 @@
 ## jXrm methods
 | Method | Description |
 | --- | --- |
-| [[jXrm.alert()]] | Show alert message |
+| [[.alert()]] | Show alert message |
+| [[.confirm()]] | Show confirm message |
+| [[.disableForm()]] | Disable fields on a form |
+| [[.enableForm()]] | Enable fields on a form |
+| [[.hideSection()]] | Hide a section |
+| [[.hideTab()]] | Hide a tab |
+| [[.openFile()]] | Open a file |
+| [[.openForm()]] | Open an entity form |
+| [[.openUrl()]] | Open an Url |
+| [[.openWebResource()]] | Open a Web Resource |
+| [[.showSection()]] | Show a section |
+| [[.showTab()]] | Show a tab |
+
 
 ## Attribute methods
 `jXrm('#id').`
