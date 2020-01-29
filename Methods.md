@@ -1,3 +1,10 @@
+## jXrm methods
+| Method | Description |
+| --- | --- |
+| [[jXrm.alert()]] | Show alert message |
+
+## Attribute methods
+`jXrm('#id').`
 
 | Method | Description |
 | --- | --- |
